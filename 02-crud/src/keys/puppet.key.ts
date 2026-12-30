@@ -24,6 +24,7 @@ export class puppetKey extends IchikaKey {
     this.routes("get", "/:id", this.getPuppetById);
     this.routes("post", "/", this.createPuppet, [new puppetValidator()]);
     this.routes("patch", "/:id", this.updatePuppet, [new puppetValidator()]);
+    this.routes("delete", "/:id", this.deletePuppet);
   }
 
   private getPuppets(c: IchikaContext): Response {
@@ -72,5 +73,12 @@ export class puppetKey extends IchikaKey {
     if (patch.catchphrase !== undefined) found.catchphrase = patch.catchphrase;
 
     return c.response.json(found);
+  }
+
+  deletePuppet(c: IchikaContext) {
+
+    const { id } = c.request.params;
+
+    return c.response.json(puppets.filter(p => p.id !== Number(id)));
   }
 }
