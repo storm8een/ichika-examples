@@ -76,9 +76,9 @@ export class puppetKey extends IchikaKey {
   }
 
   deletePuppet(c: IchikaContext) {
-
     const { id } = c.request.params;
-
-    return c.response.json(puppets.filter(p => p.id !== Number(id)));
+    puppets.splice(Number(id), 1);
+    // should send no content
+    return c.response.json(204);
   }
 }
