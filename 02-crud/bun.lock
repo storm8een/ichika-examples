@@ -5,7 +5,7 @@
     "": {
       "name": "02-crud",
       "dependencies": {
-        "ichika": "^0.1.0",
+        "ichika": "^0.2.0",
       },
       "devDependencies": {
         "@ichikajs/typescript-plugin": "^0.1.0",
@@ -28,7 +28,7 @@
 
     "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
 
-    "ichika": ["ichika@0.1.1", "", {}, "sha512-DQTbyq+TamCF/QEcRE4bZOQ212hHOpsrN7Im9EsSATABTezB5XB0iX0EArHPd83qwvg0olDISVaBByI3LYrECg=="],
+    "ichika": ["ichika@0.2.0", "", {}, "sha512-1D6KZoyz+fgwbsGv7b1AQ3t5XEz23b3TzPGnSuZLQY+HjdQ+H/awsOVdgKy7qWw2vugHIztNQ09mSDU4e7RWwA=="],
 
     "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
 

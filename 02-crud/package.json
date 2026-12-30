@@ -14,6 +14,6 @@
   },
   "type": "module",
   "dependencies": {
-    "ichika": "^0.1.0"
+    "ichika": "^0.2.0"
   }
 }
