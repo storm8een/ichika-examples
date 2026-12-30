@@ -79,6 +79,6 @@ export class puppetKey extends IchikaKey {
     const { id } = c.request.params;
     puppets.splice(Number(id), 1);
     // should send no content
-    return c.response.json(204);
+    return c.response.text('No Content');
   }
 }
