@@ -1,0 +1,19 @@
+{
+  "name": "02-crud",
+  "version": "0.1.0",
+  "devDependencies": {
+    "@ichikajs/typescript-plugin": "^0.1.0",
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "ichika": "^0.1.0"
+  }
+}
